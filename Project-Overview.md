@@ -25,7 +25,7 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 
 # Source Code Organization
 
-The Buildroot Repository will be hosted in this code repository: <TODO?
+The Buildroot Repository will be hosted in this code repository: <TODO>
 
 LED-Tiles Application code will be hosted in this code repository: [Link](https://github.com/mamc3334/final-project-led-tiles-AESD-S26)
 
@@ -34,7 +34,9 @@ TBD: Fill in this section for group projects, delete it for individual projects
 
 # Team project members:
 Aditya Ganesh - 
+
 Hyounjun Chang - LED Interface
+
 Mason McGaffin - 
 
 # Schedule Page
