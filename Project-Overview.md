@@ -4,7 +4,7 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot
 
 # Hardware Platform
 TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
@@ -24,19 +24,18 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+The Buildroot Repository will be hosted in this code repository: <TODO?
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+LED-Tiles Application code will be hosted in this code repository: [Link](https://github.com/mamc3334/final-project-led-tiles-AESD-S26)
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
 
 # Team project members:
-TBD: list members. List high level role in the project for each member
+Aditya Ganesh - 
+Hyounjun Chang - LED Interface
+Mason McGaffin - 
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
