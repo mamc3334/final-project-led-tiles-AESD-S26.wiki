@@ -1,27 +1,51 @@
 TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
+
+**Project Overview:**
+LED-tiles is a "Piano Tiles" game implemented on Raspberry Pi with an interface through 16x16 ws281x LED strip. It will be a simpler version of piano tile games such as [osu_mania](https://osu.ppy.sh/wiki/en/Game_mode/osu%21mania), but with notes falling down visually on WS2812b LED.
+
+**Goals:** TODO
+
+**Block Diagram:** TODO
+
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 # Target Build System
-Buildroot
+Buildroot will be used for the build system.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Target hardware for this project is Raspberry Pi 4B. Each member has obtained one board each.
+16 x 16 WS2812b LED strip is used as a peripheral for the project, such as this [16x16 WS2812b LED] (https://www.amazon.com/SVFISHKK-Individually-1Pack-16X16-256Pixels/dp/B0CPJ1NG4Q/ref=sr_1_8?crid=35W24WYTWM3GZ&dib=eyJ2IjoiMSJ9.0K_KJP7CUIFgTWW3RMXmeYRNQ01nHNsFYEfzFgJfr9IiJHTjitFzR2h-BQeIDttQiBb6TX4czzFuyge8ZHaam0C1854C2wPn-m_bx97e7VHNL-WBgjAlZKNa-a8Lg4DMP2S1v0AE71sZVL5sCcl3O3060KbgqClHNkZeceVWFf_iYSTlj-s51Y_zacp3bxJ3oHfkeIzLncADZNmdPetO7GQ7xQOpktkZAPvoI9EmpKm9kIuDg1-CxpCQ20ppHLWNHQjTvEI7FMwK6dJeHSkk4t54aIrd1693B_LcfrVRTck.HSbYfXZmZexELUb14w5we4Du9Wlk-JdxlyqFn4ihXyI&dib_tag=se&keywords=ws2812b%2Bled%2Bstrip%2B16x16%2Bmatrix&qid=1774802151&sprefix=%2Caps%2C250&sr=8-8&th=1) available on Amazon or Aliexpress 
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+[rpi_ws281x](https://github.com/jgarff/rpi_ws281x): Library for WS2812B LED strip
+
+[ALSA library for Audio/MIDI](https://github.com/alsa-project/alsa-lib): Wrapper library to handle audio and MIDI
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+Some components will be reused from previous assignments.
+
+Assignment 2: File I/O (partially re-used)
+
+Assignment 4: Buildroot Environment Bring-up (mostly or completely re-used)
+
+Assignment 5: Socket Server (partial re-use for aesdsocket)
+
+Assignment 8: Multithreading (partial re-use for multi-threading handling structure)
+
+Kernel drivers will not be used for this project
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+Handling Peripherals (WS2812B)
+
+Remote updates (from a server)
+
+Real-Time handling and resource allocation
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+Project from a different class will be used as a basis for ALSA/ws281x library
+[ECEN 5623 Realtime Microphone Visualizer](https://github.com/AlexRumak/ECEN5623_RealTimeVisualizer): Some re-use of audio/ws281x library from ECEN5623 (Hyounjun Chang)
 
 # Source Code Organization
 
@@ -29,15 +53,10 @@ The Buildroot Repository will be hosted in this code repository: <TODO>
 
 LED-Tiles Application code will be hosted in this code repository: [Link](https://github.com/mamc3334/final-project-led-tiles-AESD-S26)
 
+Forked version of rpi_ws281x library: <TODO>
+
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-# Team project members:
-Aditya Ganesh - 
-
-Hyounjun Chang - LED Interface
-
-Mason McGaffin - 
+Team Members: Hyounjun Chang, Aditya Ganesh, Mason McGaffin
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
