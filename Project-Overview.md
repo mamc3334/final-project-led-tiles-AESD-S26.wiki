@@ -16,7 +16,7 @@ Buildroot will be used for the build system.
 
 # Hardware Platform
 Target hardware for this project is Raspberry Pi 4B. Each member has obtained one board each.
-16 x 16 WS2812b LED strip is used as a peripheral for the project, such as this [16x16 WS2812b LED] (https://www.amazon.com/SVFISHKK-Individually-1Pack-16X16-256Pixels/dp/B0CPJ1NG4Q/ref=sr_1_8?crid=35W24WYTWM3GZ&dib=eyJ2IjoiMSJ9.0K_KJP7CUIFgTWW3RMXmeYRNQ01nHNsFYEfzFgJfr9IiJHTjitFzR2h-BQeIDttQiBb6TX4czzFuyge8ZHaam0C1854C2wPn-m_bx97e7VHNL-WBgjAlZKNa-a8Lg4DMP2S1v0AE71sZVL5sCcl3O3060KbgqClHNkZeceVWFf_iYSTlj-s51Y_zacp3bxJ3oHfkeIzLncADZNmdPetO7GQ7xQOpktkZAPvoI9EmpKm9kIuDg1-CxpCQ20ppHLWNHQjTvEI7FMwK6dJeHSkk4t54aIrd1693B_LcfrVRTck.HSbYfXZmZexELUb14w5we4Du9Wlk-JdxlyqFn4ihXyI&dib_tag=se&keywords=ws2812b%2Bled%2Bstrip%2B16x16%2Bmatrix&qid=1774802151&sprefix=%2Caps%2C250&sr=8-8&th=1) available on Amazon or Aliexpress 
+16 x 16 WS2812b LED strip is used as a peripheral for the project, such as this [16x16 WS2812b LED](https://www.amazon.com/SVFISHKK-Individually-1Pack-16X16-256Pixels/dp/B0CPJ1NG4Q/ref=sr_1_8?crid=35W24WYTWM3GZ&dib=eyJ2IjoiMSJ9.0K_KJP7CUIFgTWW3RMXmeYRNQ01nHNsFYEfzFgJfr9IiJHTjitFzR2h-BQeIDttQiBb6TX4czzFuyge8ZHaam0C1854C2wPn-m_bx97e7VHNL-WBgjAlZKNa-a8Lg4DMP2S1v0AE71sZVL5sCcl3O3060KbgqClHNkZeceVWFf_iYSTlj-s51Y_zacp3bxJ3oHfkeIzLncADZNmdPetO7GQ7xQOpktkZAPvoI9EmpKm9kIuDg1-CxpCQ20ppHLWNHQjTvEI7FMwK6dJeHSkk4t54aIrd1693B_LcfrVRTck.HSbYfXZmZexELUb14w5we4Du9Wlk-JdxlyqFn4ihXyI&dib_tag=se&keywords=ws2812b%2Bled%2Bstrip%2B16x16%2Bmatrix&qid=1774802151&sprefix=%2Caps%2C250&sr=8-8&th=1) available on Amazon or Aliexpress 
 
 # Open Source Projects Used
 [rpi_ws281x](https://github.com/jgarff/rpi_ws281x): Library for WS2812B LED strip
