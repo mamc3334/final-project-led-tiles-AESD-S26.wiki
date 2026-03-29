@@ -8,7 +8,7 @@ LED-tiles is a "Piano Tiles" game implemented on Raspberry Pi with an interface 
 **Goals:** TODO
 
 **Block Diagram:**
-<img width="1370" height="1216" alt="image" src="https://github.com/user-attachments/assets/3f14897d-5636-4fd0-afdb-d97bbf00e873" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/3f14897d-5636-4fd0-afdb-d97bbf00e873" />
 
 
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
