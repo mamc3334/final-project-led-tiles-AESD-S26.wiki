@@ -16,7 +16,7 @@ Buildroot will be used for the build system.
 
 # Hardware Platform
 Target hardware for this project is Raspberry Pi 4B. Each member has obtained one board each.
-16 x 16 WS2812b LED strip is used as a peripheral for the project, such as this [16x16 WS2812b LED](https://www.amazon.com/SVFISHKK-Individually-1Pack-16X16-256Pixels/dp/B0CPJ1NG4Q/ref=sr_1_8?crid=35W24WYTWM3GZ&dib=eyJ2IjoiMSJ9.0K_KJP7CUIFgTWW3RMXmeYRNQ01nHNsFYEfzFgJfr9IiJHTjitFzR2h-BQeIDttQiBb6TX4czzFuyge8ZHaam0C1854C2wPn-m_bx97e7VHNL-WBgjAlZKNa-a8Lg4DMP2S1v0AE71sZVL5sCcl3O3060KbgqClHNkZeceVWFf_iYSTlj-s51Y_zacp3bxJ3oHfkeIzLncADZNmdPetO7GQ7xQOpktkZAPvoI9EmpKm9kIuDg1-CxpCQ20ppHLWNHQjTvEI7FMwK6dJeHSkk4t54aIrd1693B_LcfrVRTck.HSbYfXZmZexELUb14w5we4Du9Wlk-JdxlyqFn4ihXyI&dib_tag=se&keywords=ws2812b%2Bled%2Bstrip%2B16x16%2Bmatrix&qid=1774802151&sprefix=%2Caps%2C250&sr=8-8&th=1) available on Amazon or Aliexpress 
+16 x 16 WS2812b LED strip is used as a peripheral for the project, such as this [16x16 WS2812b LED](https://www.amazon.com/SVFISHKK-Individually-1Pack-16X16-256Pixels/dp/B0CPJ1NG4Q/ref=sr_1_8?crid=35W24WYTWM3GZ&dib=eyJ2IjoiMSJ9.0K_KJP7CUIFgTWW3RMXmeYRNQ01nHNsFYEfzFgJfr9IiJHTjitFzR2h-BQeIDttQiBb6TX4czzFuyge8ZHaam0C1854C2wPn-m_bx97e7VHNL-WBgjAlZKNa-a8Lg4DMP2S1v0AE71sZVL5sCcl3O3060KbgqClHNkZeceVWFf_iYSTlj-s51Y_zacp3bxJ3oHfkeIzLncADZNmdPetO7GQ7xQOpktkZAPvoI9EmpKm9kIuDg1-CxpCQ20ppHLWNHQjTvEI7FMwK6dJeHSkk4t54aIrd1693B_LcfrVRTck.HSbYfXZmZexELUb14w5we4Du9Wlk-JdxlyqFn4ihXyI&dib_tag=se&keywords=ws2812b%2Bled%2Bstrip%2B16x16%2Bmatrix&qid=1774802151&sprefix=%2Caps%2C250&sr=8-8&th=1) available on Amazon or Aliexpress. 
 
 # Open Source Projects Used
 [rpi_ws281x](https://github.com/jgarff/rpi_ws281x): Library for WS2812B LED strip
@@ -26,34 +26,34 @@ Target hardware for this project is Raspberry Pi 4B. Each member has obtained on
 # Previously Discussed Content
 Some components will be reused from previous assignments.
 
-Assignment 2: File I/O (partially re-used)
+Assignment 2: File I/O (partially re-used): for file-handling configuration files and beat-maps
 
-Assignment 4: Buildroot Environment Bring-up (mostly or completely re-used)
+Assignment 4: Buildroot Environment Bring-up (mostly or completely re-used):
 
-Assignment 5: Socket Server (partial re-use for aesdsocket)
+Assignment 5: Socket Server (partial re-use for aesdsocket): for potential updates from server
 
-Assignment 8: Multithreading (partial re-use for multi-threading handling structure)
+Assignment 8: Multithreading (partial re-use for multi-threading handling structure): to distribute workload and handle multiple tasks simultaneously
 
 Kernel drivers will not be used for this project
 
 # New Content
-Handling Peripherals (WS2812B)
+Handling Peripherals (WS2812B): Display a grid of lights, which follows (WS2812b specs)[https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf]
 
-Remote updates (from a server)
+Remote updates (from a server): Update configuration and beat-maps from a remote server
 
-Real-Time handling and resource allocation
+Real-Time handling and resource allocation: Handle deadlines (frame-rendering), gracefully transitioning on missed deadline
 
 # Shared Material
-Project from a different class will be used as a basis for ALSA/ws281x library
-[ECEN 5623 Realtime Microphone Visualizer](https://github.com/AlexRumak/ECEN5623_RealTimeVisualizer): Some re-use of audio/ws281x library from ECEN5623 (Hyounjun Chang)
+Project from a previous class (Real-Time Operating System) will be used as a basis for ALSA/ws281x library.
+
+Some re-use of audio/ws281x library from [ECEN 5623 Realtime Microphone Visualizer](https://github.com/AlexRumak/ECEN5623_RealTimeVisualizer), done for ECEN5623 by Hyounjun Chang.
 
 # Source Code Organization
-
-The Buildroot Repository will be hosted in this code repository: <TODO>
+The Buildroot Repository will be hosted in this code repository: TODO
 
 LED-Tiles Application code will be hosted in this code repository: [Link](https://github.com/mamc3334/final-project-led-tiles-AESD-S26)
 
-Forked version of rpi_ws281x library: <TODO>
+Forked version of rpi_ws281x library: TODO
 
 # Group Overview
 Team Members: Hyounjun Chang, Aditya Ganesh, Mason McGaffin
