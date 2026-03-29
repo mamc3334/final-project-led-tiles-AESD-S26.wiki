@@ -50,7 +50,7 @@ Assignment 8: Multithreading (partial re-use for multi-threading handling struct
 Kernel drivers will not be used for this project
 
 # New Content
-Handling Peripherals (WS2812B): Display a grid of lights, which follows (WS2812b specs)[https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf]
+Handling Peripherals (WS2812B): Display a grid of lights, which follows [WS2812b specs](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf)
 
 Remote updates (from a server): Update configuration and beat-maps from a remote server
 
@@ -70,6 +70,11 @@ Forked version of rpi_ws281x library: [Link](https://github.com/hyounjunchang/ec
 
 # Group Overview
 Team Members: Hyounjun Chang, Aditya Ganesh, Mason McGaffin
+
+Roles:
+Hyounjun Chang: Peripherals and Audio Driver
+Aditya Ganesh: Build System and Remote Server
+Mason McGaffin: Core Game Logic and Integration
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
