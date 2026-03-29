@@ -64,11 +64,11 @@ Project from a previous class (Real-Time Operating System) will be used as a bas
 Some re-use of audio/ws281x library from [ECEN 5623 Realtime Microphone Visualizer](https://github.com/AlexRumak/ECEN5623_RealTimeVisualizer), done for ECEN5623 by Hyounjun Chang.
 
 # Source Code Organization
-The Buildroot Repository will be hosted in this code repository: TODO
+The Buildroot Repository will be hosted in this code repository: [Link](https://github.com/adityaganeshcu2k/finalproject-led-tiles-buildroot)
 
 LED-Tiles Application code will be hosted in this code repository: [Link](https://github.com/mamc3334/final-project-led-tiles-AESD-S26)
 
-Forked version of rpi_ws281x library: TODO
+Forked version of rpi_ws281x library: [Link](https://github.com/hyounjunchang/ecen5713_rpi_ws281x)
 
 # Group Overview
 Team Members: Hyounjun Chang, Aditya Ganesh, Mason McGaffin
