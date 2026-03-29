@@ -3,22 +3,35 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 # Overview
 
 **Project Overview:**
-LED-tiles is a "Piano Tiles" game implemented on Raspberry Pi with an interface through 16x16 ws281x LED strip. It will be a simpler version of piano tile games such as [osu_mania](https://osu.ppy.sh/wiki/en/Game_mode/osu%21mania), but with notes falling down visually on WS2812b LED.
+LED-tiles is a "Piano Tiles" game implemented on Raspberry Pi with an interface through 16x16 ws281x LED strip. It will be a simpler version of piano tile games such as [osu_mania](https://osu.ppy.sh/wiki/en/Game_mode/osu%21mania), but with notes falling down visually on WS2812b LED. 
 
-**Goals:** TODO
+Our motivation for this project is our collective interest in video games and music.
+
+**Goals:** 
+- Create functional and interactive Piano Tiles Game
+- Demonstrate application development using Buildroot on Raspberry Pi
+- Drive WS2812B LED Strip using frame generation
+- Receive input from USB Keyboard including holding key down for extended time
+- Create and output distinct audio samples over audio jack
+- **REACH**: Demonstrate ability to perform remote updates
+- **REACH**: Deploy build server using docker - (maybe remote server too)
+- **REACH**: Local multiplayer mode
 
 **Block Diagram:**
+
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/3f14897d-5636-4fd0-afdb-d97bbf00e873" />
-
-
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 # Target Build System
 Buildroot will be used for the build system.
 
 # Hardware Platform
 Target hardware for this project is Raspberry Pi 4B. Each member has obtained one board each.
+### Peripherals
 16 x 16 WS2812b LED strip is used as a peripheral for the project, such as this [16x16 WS2812b LED](https://www.amazon.com/SVFISHKK-Individually-1Pack-16X16-256Pixels/dp/B0CPJ1NG4Q/ref=sr_1_8?crid=35W24WYTWM3GZ&dib=eyJ2IjoiMSJ9.0K_KJP7CUIFgTWW3RMXmeYRNQ01nHNsFYEfzFgJfr9IiJHTjitFzR2h-BQeIDttQiBb6TX4czzFuyge8ZHaam0C1854C2wPn-m_bx97e7VHNL-WBgjAlZKNa-a8Lg4DMP2S1v0AE71sZVL5sCcl3O3060KbgqClHNkZeceVWFf_iYSTlj-s51Y_zacp3bxJ3oHfkeIzLncADZNmdPetO7GQ7xQOpktkZAPvoI9EmpKm9kIuDg1-CxpCQ20ppHLWNHQjTvEI7FMwK6dJeHSkk4t54aIrd1693B_LcfrVRTck.HSbYfXZmZexELUb14w5we4Du9Wlk-JdxlyqFn4ihXyI&dib_tag=se&keywords=ws2812b%2Bled%2Bstrip%2B16x16%2Bmatrix&qid=1774802151&sprefix=%2Caps%2C250&sr=8-8&th=1) available on Amazon or Aliexpress. 
+
+USB Keyboard
+
+Audio Jack
 
 # Open Source Projects Used
 [rpi_ws281x](https://github.com/jgarff/rpi_ws281x): Library for WS2812B LED strip
