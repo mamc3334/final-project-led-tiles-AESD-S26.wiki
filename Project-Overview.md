@@ -81,7 +81,7 @@ Hyounjun Chang: **Peripherals**, LED Matrix, Server/Client, Audio Driver, and Pe
 
 Aditya Ganesh: **Build System**, Buildroot Configuration, Frame Generation for Core Game (handling LED/game), Performance Analysis
 
-Mason McGaffin: **Core Game Logic:**, Input Handling, Game Scoring System, Game Config Parsing, Gameplay Integration
+Mason McGaffin: **Core Game Logic:**, Keyboard Input Handling, Game Scoring System, Game Config Parsing, Gameplay Integration
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
