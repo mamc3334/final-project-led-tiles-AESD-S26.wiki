@@ -14,6 +14,8 @@ Our motivation for this project is our collective interest in video games and mu
 - **REACH**: :white_check_mark: Demonstrate ability to perform remote updates
 - **REACH**: :x: Deploy build server using docker - (maybe remote server too)
 - **REACH**: :x: Local multiplayer mode
+   - Implemented everywhere except for frame generation
+
 
 **Block Diagram:**
 
