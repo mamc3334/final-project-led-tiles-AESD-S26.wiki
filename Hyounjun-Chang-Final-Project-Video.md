@@ -8,7 +8,7 @@ The video demonstrates:
 
 * Overview of the Game and Gameplay
 * Physical Connection of LED grid and SPI bus Data Transfer for lighting up LED Grid
-* Simultaneous Audio Output (.mp3 playback) and Audio Device/Driver setup
+* Simultaneous Audio Output (.mp3 playback) and Audio Device setup
 * Downloading Beatmap from a Server 
 
 ## Challenges
