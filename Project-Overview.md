@@ -13,7 +13,7 @@ Our motivation for this project is our collective interest in video games and mu
 - :white_check_mark: Create and output distinct audio samples over audio jack
 - **REACH**: :white_check_mark: Demonstrate ability to perform remote updates
 - **REACH**: :x: Deploy build server using docker - (maybe remote server too)
-- **REACH**: ?? Local multiplayer mode
+- **REACH**: :x: Local multiplayer mode
 
 **Block Diagram:**
 
