@@ -6,14 +6,14 @@ LED-tiles is a "Piano Tiles" game implemented on Raspberry Pi with an interface 
 Our motivation for this project is our collective interest in video games and music.
 
 **Goals:** 
-- Create functional and interactive Piano Tiles Game
-- Demonstrate application development using Buildroot on Raspberry Pi
-- Drive WS2812B LED Strip using frame generation
-- Receive input from USB Keyboard including holding key down for extended time
-- Create and output distinct audio samples over audio jack
-- **REACH**: Demonstrate ability to perform remote updates
-- **REACH**: Deploy build server using docker - (maybe remote server too)
-- **REACH**: Local multiplayer mode
+- :white_check_mark: Create functional and interactive Piano Tiles Game
+- :white_check_mark: Demonstrate application development using Buildroot on Raspberry Pi
+- :white_check_mark: Drive WS2812B LED Strip using frame generation
+- :white_check_mark: Receive input from USB Keyboard including holding key down for extended time
+- :white_check_mark: Create and output distinct audio samples over audio jack
+- **REACH**: :white_check_mark: Demonstrate ability to perform remote updates
+- **REACH**: :x: Deploy build server using docker - (maybe remote server too)
+- **REACH**: ?? Local multiplayer mode
 
 **Block Diagram:**
 
@@ -72,9 +72,11 @@ Forked version of rpi_ws281x library: [Link](https://github.com/hyounjunchang/ec
 Team Members: Hyounjun Chang, Aditya Ganesh, Mason McGaffin
 
 Roles:
-Hyounjun Chang: Peripherals and Audio Driver
-Aditya Ganesh: Build System and Remote Server
-Mason McGaffin: Core Game Logic and Integration
+Hyounjun Chang: LED Matrix, Server, Audio Driver
+
+Aditya Ganesh: Build System and Frame Generation
+
+Mason McGaffin: Input Handling, Core Game Logic, and Integration
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
