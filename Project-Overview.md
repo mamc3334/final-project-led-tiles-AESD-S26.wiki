@@ -36,7 +36,8 @@ Audio Jack: Current known Buildroot build does not have audio driver support for
 # Open Source Projects Used
 [rpi_ws281x](https://github.com/jgarff/rpi_ws281x): Library for WS2812B LED strip
 
-[ALSA library for Audio/MIDI](https://github.com/alsa-project/alsa-lib): Wrapper library to handle audio and MIDI
+[mpg123](https://www.mpg123.de/): libmpg123 + libout123, Wrapper Library around ALSA to handle MP3 file playback/audio buffer
+[ALSA library for Audio/MIDI](https://github.com/alsa-project/alsa-lib): Not used directly in the project, but necessary for mpg123 to handle PCM
 
 # Previously Discussed Content
 Some components will be reused from previous assignments.
