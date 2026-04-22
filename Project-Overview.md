@@ -71,12 +71,10 @@ Forked version of rpi_ws281x library: [Link](https://github.com/hyounjunchang/ec
 # Group Overview
 Team Members: Hyounjun Chang, Aditya Ganesh, Mason McGaffin
 
-Roles:
-Hyounjun Chang: LED Matrix, Server, Audio Driver
-
-Aditya Ganesh: Build System and Frame Generation
-
-Mason McGaffin: Input Handling, Core Game Logic, and Integration
+**Roles:**  
+Hyounjun Chang: LED Matrix, Server, Audio Driver  
+Aditya Ganesh: Build System and Frame Generation  
+Mason McGaffin: Input Handling, Core Game Logic, and Integration  
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
