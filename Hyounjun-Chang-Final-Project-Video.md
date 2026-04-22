@@ -1,8 +1,8 @@
 ## Overview
-This page provide's an overview of <studentname's> contribution to the AESD Final Project
+This page provide's an overview of Hyounjun's contribution to the AESD Final Project
 
 ## Video Outline
-See <TODO: insert link to video>
+See [Hyounjun's Demo Video](https://youtu.be/L85wgT_80q4)
 
 The video demonstrates:
 
