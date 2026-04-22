@@ -1,25 +1,27 @@
 ## Overview
-This page provide's an overview of Hyounjun's contribution to the AESD Final Project
+This page provides an overview of Hyounjun's contribution to the AESD Final Project
 
 ## Video Outline
 See [Hyounjun's Demo Video](https://youtu.be/L85wgT_80q4)
 
 The video demonstrates:
 
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Overview of the Game and Gameplay
+* Physical Connection of LED grid and SPI bus Data Transfer for lighting up LED Grid
+* Simultaneous Audio Output (.mp3 playback) and Audio Device/Driver setup
+* Downloading Beatmap from a Server 
 
 ## Challenges
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
-* ...
+* Breadth of Topics: SPI bus/peripherals, mpg123/ALSA audio, client/server, multithreading
+* Finding correct Required Packages/Libraries/Drivers for Buildroot, CPU scaling setup, and Hardware
+* Integration of Peripherals, some of which were dependent on other Tasks
+* Maintaining version control, and handling merge conflicts with multiple developers.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
 
-* Lesson 1
-* Lesson 2
-* ...
+* Coordinating a project with multiple developers requires good version control, and good communication. Not all tasks will be finished in one sprint, and goals need to be modified.
+* Linux Kernel is very complex, and minimizing the image in Buildroot requires specific knowledge of packages and drivers required.
+* Performance issues arise when handling multiple tasks, especially when it is timing specific like SPI bus control.
