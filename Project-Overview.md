@@ -81,6 +81,8 @@ Mason McGaffin: Input Handling, Core Game Logic, and Integration
 
 # Future Work
 
+- Finish integrating 2 player mode.
+- Modify submodule to initialize using game config file.
 - Containerize and deploy the game using Docker.
 - Integrate with AWS ECS to deploy new game images quickly and smoothly.  
 - Create game graphics for intro and score display on the LED grid.  
