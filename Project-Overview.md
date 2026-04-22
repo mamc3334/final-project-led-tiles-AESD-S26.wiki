@@ -7,15 +7,15 @@ Our motivation for this project is our collective interest in video games and mu
 
 **Goals:** 
 - :white_check_mark: Create functional and interactive Piano Tiles Game
-- :white_check_mark: Demonstrate application development using Buildroot on Raspberry Pi
-- :white_check_mark: Drive WS2812B LED Strip using frame generation
-- :white_check_mark: Receive input from USB Keyboard including holding key down for extended time
-- :white_check_mark: Create and output distinct audio samples over audio jack
-- **REACH**: :white_check_mark: Demonstrate ability to perform remote updates
+- :white_check_mark: Demonstrate Linux build system using Buildroot on Raspberry Pi
+- :white_check_mark: Use SPI bus to control WS2812B LED Strip during frame generation
+- :white_check_mark: Receive input from USB Keyboard including holding key down for extended time without blocking other threads
+- :white_check_mark: Handle audio/hardware configurations in buildroot/compilation so audio could be played over the game 
+- :x: Create and output distinct audio samples over audio jack (dropped)
+- **REACH**: :white_check_mark: Demonstrate ability to perform remote updates (download beatmap)
 - **REACH**: :x: Deploy build server using docker - (maybe remote server too)
 - **REACH**: :x: Local multiplayer mode
    - Implemented everywhere except for frame generation
-
 
 **Block Diagram:**
 
