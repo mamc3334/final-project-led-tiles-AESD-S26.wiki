@@ -78,3 +78,7 @@ Mason McGaffin: Input Handling, Core Game Logic, and Integration
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
+
+# Future Work
+
+Containerize and deploy the game using Docker. Develop an mp3 to beatmap tool that 
