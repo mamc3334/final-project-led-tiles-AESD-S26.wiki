@@ -7,7 +7,7 @@ The core game logic and integration went hand in hand. Mason was tasked with int
 Lastly, Mason integrated the config reader which red a configuration file to configure the gameplay. However, at the team's request due to timing constraints and associated risk, we were not able to fully integrate the parsed configs into the frame generator submodule. 
 
 ## Video Outline
-See <TODO: insert link to video>
+See **[VIDEO LINK](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/mamc3334_colorado_edu/IQBfqulDEWzAT5u9ds2L28MiAU17-_Goch8HiYEKQqGf3Ng?e=WwBn3A)**
 
 The video demonstrates:
 
