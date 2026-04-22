@@ -44,13 +44,13 @@ Some components will be reused from previous assignments.
 
 Assignment 2: File I/O (partially re-used): for file-handling configuration files and beat-maps
 
-Assignment 4: Buildroot Environment Bring-up (mostly or completely re-used):
+Assignment 4: Buildroot Environment Bring-up (mostly or completely re-used): for a fresh build system with functional game
 
-Assignment 5: Socket Server (partial re-use for aesdsocket): for potential updates from server
+Assignment 5: Socket Server (partial re-use for aesdsocket): for potential updates from server (beatmap)
 
-Assignment 8: Multithreading (partial re-use for multi-threading handling structure): to distribute workload and handle multiple tasks simultaneously
+Assignment 8: Multithreading (partial re-use for multi-threading handling structure): to distribute workload and handle multiple tasks simultaneously (keyboard input, game logic, audio playback, LED light strip)
 
-Kernel drivers will not be used for this project
+Kernel drivers will not be used for this project, but using modprobe to insert audio driver for Pi 4b was necessary.
 
 # New Content
 Handling Peripherals (WS2812B): Display a grid of lights, which follows [WS2812b specs](https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf)
@@ -59,10 +59,12 @@ Remote updates (from a server): Update configuration and beat-maps from a remote
 
 Real-Time handling and resource allocation: Handle deadlines (frame-rendering), gracefully transitioning on missed deadline
 
+Char Device Input Processing: Modifying Char Driver input (keyboard, single character) to enable multiple input handling concurrently (keyboard holds, multiple keyboard inputs)
+
 # Shared Material
 Project from a previous class (Real-Time Operating System) will be used as a basis for ALSA/ws281x library.
 
-Some re-use of audio/ws281x library from [ECEN 5623 Realtime Microphone Visualizer](https://github.com/AlexRumak/ECEN5623_RealTimeVisualizer), done for ECEN5623 by Hyounjun Chang.
+Some re-use of ws281x library from [ECEN 5623 Realtime Microphone Visualizer](https://github.com/AlexRumak/ECEN5623_RealTimeVisualizer), done for ECEN5623 by Hyounjun Chang.
 
 # Source Code Organization
 The Buildroot Repository will be hosted in this code repository: [Link](https://github.com/adityaganeshcu2k/finalproject-led-tiles-buildroot)
@@ -75,9 +77,9 @@ Forked version of rpi_ws281x library: [Link](https://github.com/hyounjunchang/ec
 Team Members: Hyounjun Chang, Aditya Ganesh, Mason McGaffin
 
 **Roles:**  
-Hyounjun Chang: LED Matrix, Server, Audio Driver  
-Aditya Ganesh: Build System and Frame Generation  
-Mason McGaffin: Input Handling, Core Game Logic, Config Reader, and Integration  
+Hyounjun Chang:** Peripherals **LED Matrix, Server/Client, Audio Driver, and Peripheral Integration
+Aditya Ganesh: **Build System** Buildroot Configuration, Frame Generation for Core Game (handling LED/game), Performance Analysis
+Mason McGaffin: **Core Game Logic** Input Handling, Game Scoring System, Game Config Parsing, Gameplay Integration
 
 # Schedule Page
 [Link to Schedule Page](https://github.com/users/mamc3334/projects/5/views/1)
@@ -85,7 +87,7 @@ Mason McGaffin: Input Handling, Core Game Logic, Config Reader, and Integration
 # Future Work
 
 - Finish integrating 2 player mode.
-- Modify submodule to initialize using game config file.
+- Modify submodule to initialize using game config file (rather than simply reading configuration as of right now).
 - Containerize and deploy the game using Docker.
 - Integrate with AWS ECS to deploy new game images quickly and smoothly.  
 - Create game graphics for intro and score display on the LED grid.  
