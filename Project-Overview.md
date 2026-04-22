@@ -81,7 +81,7 @@ Mason McGaffin: Input Handling, Core Game Logic, and Integration
 
 # Future Work
 
-Containerize and deploy the game using Docker.  
-Integrate with AWS ECS to deploy new game images quickly and smoothly.  
-Create game graphics for intro and score display on the LED grid.  
-Develop a tool that allows the user to pass a mp3 song file as an argument and it automatically generates a beatmap file.
+- Containerize and deploy the game using Docker.
+- Integrate with AWS ECS to deploy new game images quickly and smoothly.  
+- Create game graphics for intro and score display on the LED grid.  
+- Develop a tool that allows the user to pass a mp3 song file as an argument and it automatically generates a beatmap file.
