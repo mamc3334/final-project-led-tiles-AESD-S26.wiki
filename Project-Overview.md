@@ -94,3 +94,4 @@ Mason McGaffin: **Core Game Logic:**, Keyboard Input Handling, Game Scoring Syst
 - Integrate with AWS ECS to deploy new game images quickly and smoothly.  
 - Create game graphics for intro and score display on the LED grid.  
 - Develop a tool that allows the user to pass a mp3 song file as an argument and it automatically generates a beatmap file.
+- Modify audio player so it play notes/song as the user hits the beats. 
