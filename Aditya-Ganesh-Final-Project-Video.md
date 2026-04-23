@@ -2,8 +2,12 @@
 
 This page provides an overview of Aditya Ganesh's contribution to the Piano Tiles AESD Final Project.
 
-# Video Link
+# Video Link and Outline
 https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/adga5133_colorado_edu/IQBhrJyZhCbOS4Z-ZPYGwJiGAX1NMpAf6R4TH9MJf-MEKaY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=wkfUIS
+
+1. Shows the gameplay and how piano tiles works
+2. Talks about the buildroot image for the piano tiles game
+3. Talks about what frame generation apis involved and how that is reflected in the gameplay
 
 # Tasks Allocated
 
